@@ -1,0 +1,798 @@
+Build a complete single-file premium website for
+Naman & Associates — a Chartered Accountancy firm.
+
+---
+
+## BUSINESS DETAILS
+
+Firm Name: Naman & Associates
+Type: Chartered Accountancy Firm
+Tagline: "Precision. Integrity. Excellence."
+Global reach: USA, Australia, UK, Canada, India
+Clients: Individuals, businesses, CPAs, EAs, CAs
+Phone: +91-8788020674
+Email: namanassociates01@gmail.com
+WhatsApp: wa.me/918788020674
+LinkedIn: linkedin.com/company/naman-associates-ca-firm
+Facebook: facebook.com/profile.php?id=100088112049901
+
+Services (5 core areas):
+1. Accounting & Bookkeeping
+2. Audit & Assurance
+3. Corporate & Other Laws
+4. Taxation
+5. Management Consultancy
+
+---
+
+## DESIGN DIRECTION
+
+Aesthetic: Global CA firm. Think Deloitte meets
+boutique — authoritative, clean, international.
+Not Indian-generic. Not startup-flashy.
+Serious money energy. Trust at first glance.
+
+Colors:
+--black:       #08090D
+--surface:     #0F1016
+--card:        #15161E
+--navy-deep:   #0A0E24
+--navy:        #0D1535
+--gold:        #B8953F
+--gold-lt:     #CBA95A
+--gold-glow:   rgba(184,149,63,0.12)
+--white:       #F2F0EC
+--muted:       #64657A
+--border:      rgba(255,255,255,0.06)
+--accent-blue: #2563EB  (used sparingly,
+               only on global reach badges)
+--green:       #16A34A  (WhatsApp button only)
+
+Typography:
+Display: Playfair Display 700 — refined,
+  authoritative, used by premium finance brands
+Subhead: DM Sans 600 — clean, modern
+Body: DM Sans 400 — highly readable
+Numbers: Playfair Display 700 — serif weight
+  gives financial stats gravitas
+
+Motifs:
+- Thin 1px gold horizontal rules
+- Subtle diagonal line texture on dark sections
+  (repeating-linear-gradient at 45deg,
+  rgba(255,255,255,0.015) 1px, transparent 1px,
+  background-size: 32px 32px)
+- Gold left-border on all cards (3px)
+- Globe/world map SVG outline faintly visible
+  behind the hero global reach section
+  (opacity: 0.04, gold stroke)
+- Corner bracket CSS accents on service cards
+
+---
+
+## SECTION 1 — NAVBAR
+
+Height: 66px
+Transparent at top of page
+On scroll:
+  Background: rgba(8,9,13,0.96)
+  Backdrop-filter: blur(18px)
+  Border-bottom: 1px solid rgba(184,149,63,0.15)
+
+LEFT:
+  Text logo: "Naman & Associates"
+  Font: Playfair Display, 700, 1.35rem
+  Color: #F2F0EC
+  "&" color: #B8953F
+
+CENTER:
+  Links: Home · Services · About · Contact
+  Font: DM Sans, 500, 0.8rem
+  Letter-spacing: 0.08em, uppercase
+  Color: rgba(242,240,236,0.55)
+  Hover: color #B8953F + gold underline
+
+RIGHT:
+  "Book Consultation" button
+  Background: #B8953F, color: #08090D
+  Padding: 9px 22px, border-radius: 2px
+  Font: DM Sans, 600, 0.8rem, uppercase
+  Letter-spacing: 0.08em
+  Hover: background #CBA95A,
+    box-shadow: 0 0 20px rgba(184,149,63,0.3)
+
+Mobile:
+  Hamburger right, logo left
+  Full-screen dark overlay menu
+  Links stacked, font: Playfair Display, 2rem
+
+---
+
+## SECTION 2 — HERO
+
+Min-height: 100vh
+Background: #08090D
+Position: relative, overflow: hidden
+
+Background elements (decorative, no images):
+  1. Diagonal texture overlay (full section)
+  2. Radial gold glow:
+     position: absolute, top: 30%, right: 15%
+     width: 600px, height: 600px
+     background: radial-gradient(circle,
+       rgba(184,149,63,0.07), transparent 65%)
+     pointer-events: none
+  3. Large "N&A" monogram:
+     position: absolute, right: -40px, top: 50%
+     transform: translateY(-50%)
+     font: Playfair Display, 700
+     font-size: 28vw, line-height: 1
+     color: rgba(184,149,63,0.03)
+     letter-spacing: -0.02em
+     pointer-events: none, user-select: none
+
+Content: vertically centered, max-width 760px
+Padding: 0 80px on desktop
+
+Global reach badge (top):
+  Display: inline-flex, align-items: center
+  Gap: 8px
+  Background: rgba(37,99,235,0.08)
+  Border: 1px solid rgba(37,99,235,0.2)
+  Border-radius: 20px
+  Padding: 6px 16px
+  Font: DM Sans, 600, 0.7rem
+  Letter-spacing: 0.2em, uppercase
+  Color: #93C5FD
+  Content: "🌐 Serving USA · UK · Australia ·
+    Canada · India"
+  Margin-bottom: 32px
+
+H1:
+  Font: Playfair Display, 700
+  Font-size: clamp(3rem, 5.5vw, 6rem)
+  Color: #F2F0EC
+  Line-height: 1.0
+  Margin-bottom: 8px
+  Content (2 lines):
+    "Naman &"
+    "Associates"
+  "Associates" — italic style variant
+
+H2:
+  Font: Playfair Display, 400, italic
+  Font-size: clamp(1.2rem, 2.2vw, 2rem)
+  Color: #B8953F
+  Margin-bottom: 32px
+  Content: "Chartered Accountants"
+
+Gold rule: 64px, 1px, #B8953F
+Margin: 0 0 32px
+
+Tagline:
+  Font: DM Sans, 400, 1.05rem
+  Color: rgba(242,240,236,0.6)
+  Line-height: 1.9, max-width: 520px
+  Margin-bottom: 48px
+  Content:
+    "From bookkeeping to boardroom advisory —
+    we bring precision, integrity, and deep
+    expertise to every engagement. Trusted by
+    individuals and enterprises across
+    India and the globe."
+
+CTA row:
+  Primary "Book a Consultation":
+    Background: #B8953F, color: #08090D
+    Padding: 15px 34px, border-radius: 2px
+    Font: DM Sans, 700, 0.88rem, uppercase
+    Letter-spacing: 0.1em
+    Hover: #CBA95A + translateY(-2px)
+    + box-shadow: 0 8px 32px
+      rgba(184,149,63,0.28)
+
+  Secondary "Our Services":
+    Background: transparent
+    Border: 1px solid rgba(242,240,236,0.2)
+    Color: rgba(242,240,236,0.65)
+    Same size as primary
+    Hover: border-color #B8953F,
+      color #B8953F
+
+Trust chips (below CTAs, margin-top: 36px):
+  Display: flex, gap: 24px, flex-wrap: wrap
+  Each: flex row, gap: 8px
+  ✓ icon: #16A34A (green checkmark)
+  Text: DM Sans, 0.78rem,
+    rgba(242,240,236,0.4)
+  Items:
+    ✓ ICAI Registered
+    ✓ Global Clientele
+    ✓ 100% Compliance Focused
+    ✓ Technology Driven
+
+Scroll indicator:
+  Bottom center, animated bounce
+  Thin gold line + "SCROLL" text
+  rgba(184,149,63,0.4)
+
+---
+
+## SECTION 3 — GLOBAL REACH BAR
+
+Background: #0F1016
+Border-top + bottom: 1px solid rgba(184,149,63,0.1)
+Padding: 36px 0
+
+Single row, max-width: 1000px, centered
+Display: flex, justify-content: center
+Gap: 0
+
+5 country chips — each:
+  Padding: 14px 36px
+  Border-right: 1px solid rgba(255,255,255,0.06)
+  Last: no border
+  Text-align: center
+
+  Flag emoji: font-size 1.4rem, display block
+  Country: DM Sans, 600, 0.78rem
+    letter-spacing: 0.12em, uppercase
+    color: rgba(242,240,236,0.45)
+    margin-top: 6px
+
+Countries: 🇮🇳 India · 🇺🇸 USA · 🇬🇧 UK ·
+  🇦🇺 Australia · 🇨🇦 Canada
+
+---
+
+## SECTION 4 — STATS
+
+Background: #0F1016
+Padding: 64px 0
+
+4-column grid, max-width: 1100px, centered
+Dividers between: 1px rgba(255,255,255,0.06)
+
+Each stat:
+  Text-align: center, padding: 16px 24px
+
+  Number:
+    Playfair Display, 700, 4rem
+    Color: #B8953F, line-height: 1
+
+  Label:
+    DM Sans, 500, 0.7rem
+    Letter-spacing: 0.2em, uppercase
+    Color: rgba(242,240,236,0.35)
+    Margin-top: 10px
+
+Stats:
+  5+ | Years in Practice
+  200+ | Clients Served
+  5 | Countries Served
+  100% | On-Time Delivery
+
+---
+
+## SECTION 5 — SERVICES
+
+Background: #08090D
+Padding: 120px 0
+
+Section label (left):
+  DM Sans, 600, 0.7rem, #B8953F
+  Letter-spacing: 0.35em, uppercase
+  Content: "What We Offer"
+
+H2:
+  Playfair Display, 700
+  clamp(2.2rem, 3.8vw, 3.6rem)
+  Color: #F2F0EC, line-height: 1.1
+  Content: "Five Pillars of
+  Financial Excellence"
+
+Gold rule: 56px, 1px, left-aligned
+Margin: 20px 0 16px
+
+Subtitle:
+  DM Sans, 400, 0.96rem
+  Color: rgba(242,240,236,0.45)
+  Max-width: 520px, line-height: 1.85
+  Content:
+    "Comprehensive financial services for
+    individuals, businesses, and global
+    professionals — delivered with precision
+    and deep domain expertise."
+
+Grid: 3 columns on desktop,
+  2 on tablet, 1 on mobile
+  Gap: 2px, margin-top: 56px
+  5 cards total (last row: 2 centered)
+
+Each service card:
+  Background: #15161E
+  Border: 1px solid rgba(255,255,255,0.06)
+  Border-left: 3px solid transparent
+  Padding: 44px 36px 40px
+  Position: relative, overflow: hidden
+  Transition: all 0.3s ease
+
+  Corner bracket (::after):
+    Top-right, 14px × 14px
+    Border-top + border-right:
+      1px solid rgba(184,149,63,0.15)
+    Position: absolute, top: 18px, right: 18px
+    Transition: border-color 0.3s
+
+  Hover:
+    Border-left-color: #B8953F
+    Background: #1A1B24
+    Transform: translateY(-5px)
+    Box-shadow: 0 20px 48px rgba(0,0,0,0.3)
+    ::after border-color: #B8953F
+
+  Hover icon: color brightens to #B8953F
+
+  Number:
+    Position: absolute, bottom: 20px, right: 28px
+    Playfair Display, 700, 5rem
+    Color: rgba(184,149,63,0.04)
+    Line-height: 1
+
+  Icon: 2rem, margin-bottom: 22px
+    Color: rgba(184,149,63,0.6)
+    Transition: color 0.3s
+
+  Title:
+    Playfair Display, 600, 1.25rem
+    Color: #F2F0EC, margin-bottom: 14px
+
+  Description:
+    DM Sans, 400, 0.87rem
+    Color: rgba(242,240,236,0.45)
+    Line-height: 1.85
+
+5 Services:
+
+01 | 📒 Accounting & Bookkeeping
+"Accurate, technology-driven bookkeeping
+for businesses of all sizes. We maintain
+clean financial records so you always know
+exactly where you stand — whether you're
+in Lucknow or London."
+
+02 | 🔍 Audit & Assurance
+"Thorough statutory, internal, and tax
+audits conducted with zero compromise on
+accuracy. Our audit process gives
+stakeholders complete confidence in your
+financial statements."
+
+03 | ⚖️ Corporate & Other Laws
+"End-to-end compliance with Companies
+Act, FEMA, RBI regulations, and
+international corporate laws. We navigate
+the complexity so your business stays
+protected and compliant."
+
+04 | 📊 Taxation
+"Strategic tax planning and preparation
+for individuals, HUFs, and corporates —
+including Indian income tax, GST, and
+international tax for NRIs, CPAs,
+and global businesses."
+
+05 | 🧠 Management Consultancy
+"CFO-level advisory, financial planning,
+business restructuring, and growth
+strategy — delivered by experienced
+professionals who understand both
+numbers and business dynamics."
+
+---
+
+## SECTION 6 — WHY CHOOSE US
+
+Background: #0F1016
+Padding: 120px 0
+Diagonal texture overlay active
+
+2-column layout, gap: 88px
+
+LEFT col:
+  Section label: "Why Naman & Associates"
+  H2:
+    "Built on Trust.
+    Driven by Precision."
+    Playfair Display, 700
+    clamp(2rem, 3.5vw, 3.4rem)
+    "Precision." italic + gold color
+
+  Gold rule: 52px, 1px
+
+  Paragraphs (DM Sans, 0.96rem, muted):
+    Para 1:
+      "At Naman & Associates, we believe
+      that great financial counsel goes
+      beyond compliance. It's about
+      understanding your goals, anticipating
+      risks, and delivering solutions that
+      actually move your business forward."
+
+    Para 2:
+      "Our team brings deep expertise
+      across Indian and international
+      financial frameworks — making us
+      uniquely positioned to serve clients
+      in India as well as CPAs, EAs, and
+      businesses across the USA, UK,
+      Australia, and Canada."
+
+  CTA: "Work With Us →" (gold outline button)
+
+RIGHT col:
+  6 promise cards in 2×3 grid:
+    Each card:
+      Background: #15161E
+      Border: 1px solid rgba(255,255,255,0.06)
+      Border-left: 3px solid #B8953F
+      Padding: 24px 22px
+      Border-radius: 2px
+
+      Icon: 1.4rem, margin-bottom: 10px
+      Title: DM Sans, 600, 0.88rem,
+        color: #F2F0EC, uppercase,
+        letter-spacing: 0.06em
+      Text: DM Sans, 400, 0.8rem,
+        color: rgba(242,240,236,0.45),
+        line-height: 1.7
+
+    6 promises from their existing site:
+    👤 Client-Focused
+       "Your goals drive every
+       recommendation we make."
+    🏆 Quality & Excellence
+       "Committed to value addition
+       in every engagement."
+    🌐 Global Expertise
+       "Deep knowledge of Indian and
+       international financial law."
+    💻 Technology Driven
+       "Modern tools for faster,
+       more accurate delivery."
+    🔒 Confidentiality
+       "Your financial data stays
+       completely protected."
+    ⏱️ Timely Execution
+       "Deadlines are non-negotiable.
+       Always on time."
+
+---
+
+## SECTION 7 — WHO WE SERVE
+
+Background: #08090D
+Padding: 100px 0
+
+Section label + H2:
+  H2: "Who We Work With"
+  Playfair Display, 700
+
+Subtitle: "From salaried individuals
+  to multinational enterprises —
+  our services are tailored to your
+  specific context and goals."
+
+4-column card grid:
+  Each client type card:
+    Background: #15161E
+    Border: 1px solid rgba(255,255,255,0.06)
+    Border-top: 2px solid #B8953F
+    Padding: 36px 28px
+    Text-align: center
+
+    Icon: 2.2rem, margin-bottom: 16px
+    Title: Playfair Display, 600, 1.1rem,
+      #F2F0EC
+    Description: DM Sans, 0.82rem,
+      muted, line-height 1.75
+
+  Cards:
+  👤 Individuals & HUFs
+     "ITR filing, tax planning,
+     and personal finance advisory
+     for salaried and self-employed
+     individuals."
+
+  🏢 Businesses & Startups
+     "Bookkeeping, GST, audit, and
+     compliance — everything your
+     growing business needs in one place."
+
+  🌍 Global Professionals
+     "Specialised services for NRIs,
+     CPAs, EAs, and international
+     clients requiring India-linked
+     financial expertise."
+
+  🏦 Enterprises & Corporates
+     "CFO services, management
+     consultancy, audit, and
+     strategic financial planning
+     for larger organisations."
+
+---
+
+## SECTION 8 — CONTACT
+
+Background: #0F1016
+Padding: 120px 0
+
+2-column layout, max-width: 1100px, gap: 80px
+
+LEFT — info:
+  Label: "Get In Touch"
+  H2:
+    "Let's Work On Your
+    Finances Together"
+    "Together" italic gold
+
+  Body text:
+    "Whether you're filing your first
+    ITR, restructuring your business,
+    or need an outsourced accounting
+    partner from across the globe —
+    we're ready to help."
+
+  Contact detail rows:
+    Each: 40px icon circle (gold border,
+    gold icon) + label + value
+
+    📍 Location: Lucknow, Uttar Pradesh
+    📞 Phone: +91-8788020674
+    ✉️ Email: namanassociates01@gmail.com
+    💼 LinkedIn: naman-associates-ca-firm
+    🕐 Response: Within 24 hours
+
+  WhatsApp CTA:
+    "💬 Chat on WhatsApp"
+    Background: #16A34A, color: white
+    Font: DM Sans, 700, uppercase
+    Padding: 15px 32px, border-radius: 2px
+    Hover: #15803D + green glow
+    Link: wa.me/918788020674
+
+  Social row below:
+    LinkedIn · Facebook · WhatsApp
+    Icon circles, gold border, gold icons
+
+RIGHT — inquiry form:
+  Background: #15161E
+  Border: 1px solid rgba(184,149,63,0.12)
+  Border-top: 2px solid #B8953F
+  Padding: 48px 40px, border-radius: 4px
+
+  Heading: "Send an Inquiry"
+    Playfair Display, 600, 1.75rem
+  Sub: "We'll get back to you
+    within 24 hours."
+    DM Sans, 0.85rem, muted
+
+  Fields:
+    Dark inputs, gold focus ring
+    Border-radius: 2px
+    Font: DM Sans
+
+    Row 1 (2-col):
+      Full Name (text)
+      Phone Number (tel)
+
+    Row 2 (2-col):
+      Service Required (select):
+        Accounting & Bookkeeping
+        Audit & Assurance
+        Corporate & Other Laws
+        Taxation
+        Management Consultancy
+        Multiple Services
+        Not Sure — Need Guidance
+
+      Client Type (select):
+        Individual / HUF
+        Business / Startup
+        NRI / Global Professional
+        Corporate / Enterprise
+        CPA / EA / CA (Outsourcing)
+
+    Message (textarea, 3 rows)
+      Placeholder: "Tell us briefly about
+      your requirements..."
+
+  Submit button:
+    Full width, background: #B8953F
+    Color: #08090D, DM Sans 700, uppercase
+    Padding: 16px, letter-spacing: 0.1em
+    Hover: #CBA95A + soft shadow
+    On submit: open WhatsApp
+    wa.me/918788020674 with pre-filled:
+    "Hi! I'm [name]. I'm a [client type]
+    looking for help with [service].
+    [message]. Please get in touch."
+
+---
+
+## SECTION 9 — FOOTER
+
+Background: #08090D
+Border-top: 1px solid rgba(184,149,63,0.1)
+Padding: 64px 0 0
+
+3-column grid:
+
+Left:
+  "Naman & Associates"
+    Playfair Display, 700, 1.5rem
+  "&" in gold
+  Tagline: "Precision. Integrity. Excellence."
+    DM Sans, 0.85rem, muted
+  Margin-top: 14px
+  Global badge:
+    "🌐 India · USA · UK · Australia · Canada"
+    DM Sans, 0.72rem, rgba(242,240,236,0.3)
+    letter-spacing: 0.1em
+  Social icons:
+    LinkedIn · Facebook · WhatsApp · Email
+    36px circles, gold border, gold color
+
+Center:
+  Label: "Services"
+  List: Accounting & Bookkeeping ·
+    Audit & Assurance · Corporate Laws ·
+    Taxation · Management Consultancy
+
+Right:
+  Label: "Contact"
+  +91-8788020674
+  namanassociates01@gmail.com
+  Lucknow, Uttar Pradesh, India
+  Mon–Sat: 9am–7pm IST
+
+Bottom bar:
+  Border-top: rgba(255,255,255,0.05)
+  Padding: 22px 0
+  Left: "© 2025 Naman & Associates.
+    All Rights Reserved."
+  Right: "ICAI Registered | Global CA Firm"
+  Font: DM Sans, xs, muted
+
+---
+
+## ANIMATIONS
+
+All sections: .fi class + IntersectionObserver
+  opacity 0→1, translateY 28px→0
+  Duration: 0.6s ease
+  Stagger .d1–.d5 on grid children
+
+Hero on load:
+  H1: clip-path reveal left→right, 0.9s, delay 0.2s
+  Subtitle: fade up, delay 0.4s
+  CTAs: fade up, delay 0.6s
+
+Stats: count-up on scroll enter
+  Duration: 1.8s ease-out
+
+Gold rules: width 0→full on scroll
+  Duration: 0.7s ease
+
+Service cards: stagger 0.08s per card
+
+Gold glow pulse on primary CTA buttons:
+  @keyframes: box-shadow oscillates
+  3.5s infinite
+
+---
+
+## TECHNICAL
+
+Single file HTML only
+Pure HTML + CSS + JS
+No frameworks, no npm, no build step
+GitHub Pages ready (index.html)
+Google Fonts:
+  Playfair Display + DM Sans via @import
+Mobile-first, fully responsive
+WhatsApp: wa.me/918788020674
+Form: opens WhatsApp on submit
+All sections smooth-scroll from navbar
+No horizontal overflow on any screen size
+
+---
+
+## SEO IN <head>
+
+<title>Naman & Associates | Chartered
+Accountants — Lucknow & Global</title>
+
+<meta name="description" content="Naman
+& Associates — ICAI registered CA firm
+offering accounting, audit, taxation, and
+management consultancy to clients in India,
+USA, UK, Australia, and Canada."/>
+
+<meta name="keywords" content="CA firm
+Lucknow, chartered accountant Lucknow,
+accounting bookkeeping India, outsourced
+accounting USA, tax consultant India,
+Naman Associates CA"/>
+
+JSON-LD:
+{
+  "@context": "https://schema.org",
+  "@type": "AccountingService",
+  "name": "Naman & Associates",
+  "description": "ICAI registered CA firm
+    offering accounting, audit, taxation
+    and management consultancy globally",
+  "url": "https://nassociates.in",
+  "telephone": "+918788020674",
+  "email": "namanassociates01@gmail.com",
+  "address": {
+    "@type": "PostalAddress",
+    "addressLocality": "Lucknow",
+    "addressRegion": "Uttar Pradesh",
+    "addressCountry": "IN"
+  },
+  "areaServed": ["IN","US","GB","AU","CA"],
+  "priceRange": "₹₹",
+  "openingHours": "Mo-Sa 09:00-19:00",
+  "sameAs": [
+    "https://linkedin.com/company/naman-associates-ca-firm",
+    "https://wa.me/918788020674"
+  ]
+}
+
+---
+
+## QUALITY CHECKLIST
+
+✓ Single file, opens directly in browser
+✓ Playfair Display loads on all headings
+✓ Gold #B8953F consistent throughout
+✓ Global reach bar shows all 5 countries
+✓ Stats section visible below hero
+✓ All 5 service cards render + hover works
+✓ Gold left-border on hover (service cards)
+✓ Why Choose Us — 6 promise cards in grid
+✓ Who We Serve — 4 client type cards
+✓ Contact form opens WhatsApp on submit
+✓ WhatsApp green button visible + works
+✓ Navbar transparent → frosted on scroll
+✓ Mobile: all sections stack cleanly
+✓ No horizontal scroll on mobile
+✓ Footer 3-column, collapses on mobile
+✓ JSON-LD valid in <head>
+✓ Diagonal texture visible on dark sections
+✓ Scroll animations trigger correctly
+✓ Count-up fires once on stat scroll
+✓ All CTAs have hover states
+
+---
+
+## TONE & COPY DIRECTION
+
+Professional, global, trustworthy.
+This is a firm serving both local Indian
+clients AND international professionals.
+Copy should feel:
+- Competent, not boastful
+- Global, not provincial
+- Warm enough to approach, authoritative
+  enough to trust
+- Clear — no jargon, no bullet dumps
+
+Every visitor should feel:
+"These people know exactly what they're
+doing. I can trust them with my books."
+
+P.S Also a disclaimer that this is a demo website for the firm, no attempt to impersonate the business

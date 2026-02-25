@@ -1,0 +1,1687 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Naman &amp; Associates | Chartered Accountants — Lucknow &amp; Global</title>
+  <meta name="description" content="Naman &amp; Associates — ICAI registered CA firm offering accounting, audit, taxation, and management consultancy to clients in India, USA, UK, Australia, and Canada." />
+  <meta name="keywords" content="CA firm Lucknow, chartered accountant Lucknow, accounting bookkeeping India, outsourced accounting USA, tax consultant India, Naman Associates CA" />
+  <meta property="og:title" content="Naman &amp; Associates | Chartered Accountants" />
+  <meta property="og:description" content="ICAI registered CA firm offering accounting, audit, taxation and management consultancy globally." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AccountingService",
+    "name": "Naman & Associates",
+    "description": "ICAI registered CA firm offering accounting, audit, taxation and management consultancy globally",
+    "url": "https://nassociates.in",
+    "telephone": "+918788020674",
+    "email": "namanassociates01@gmail.com",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Lucknow",
+      "addressRegion": "Uttar Pradesh",
+      "addressCountry": "IN"
+    },
+    "areaServed": ["IN","US","GB","AU","CA"],
+    "priceRange": "₹₹",
+    "openingHours": "Mo-Sa 09:00-19:00",
+    "sameAs": [
+      "https://linkedin.com/company/naman-associates-ca-firm",
+      "https://wa.me/918788020674"
+    ]
+  }
+  </script>
+  <style>
+    /* ─── RESET & BASE ─────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --black:      #08090D;
+      --surface:    #0F1016;
+      --card:       #15161E;
+      --navy-deep:  #0A0E24;
+      --navy:       #0D1535;
+      --gold:       #B8953F;
+      --gold-lt:    #CBA95A;
+      --gold-glow:  rgba(184,149,63,0.12);
+      --white:      #F2F0EC;
+      --muted:      #64657A;
+      --border:     rgba(255,255,255,0.06);
+      --accent-blue:#2563EB;
+      --green:      #16A34A;
+    }
+    html { scroll-behavior: smooth; overflow-x: hidden; }
+    body {
+      background: var(--black);
+      color: var(--white);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 16px;
+      line-height: 1.6;
+      overflow-x: hidden;
+    }
+    a { text-decoration: none; color: inherit; }
+    img { display: block; max-width: 100%; }
+    button { cursor: pointer; border: none; background: none; font-family: inherit; }
+
+    /* ─── DIAGONAL TEXTURE ─────────────────────────────── */
+    .tex {
+      position: relative;
+    }
+    .tex::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: repeating-linear-gradient(
+        45deg,
+        rgba(255,255,255,0.015) 1px,
+        transparent 1px,
+        transparent 32px,
+        rgba(255,255,255,0.015) 32px
+      );
+      background-size: 32px 32px;
+      pointer-events: none;
+      z-index: 0;
+    }
+    .tex > * { position: relative; z-index: 1; }
+
+    /* ─── SCROLL ANIMATIONS ────────────────────────────── */
+    .fi {
+      opacity: 0;
+      transform: translateY(28px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+    .fi.visible { opacity: 1; transform: translateY(0); }
+    .d1 { transition-delay: 0.05s; }
+    .d2 { transition-delay: 0.13s; }
+    .d3 { transition-delay: 0.21s; }
+    .d4 { transition-delay: 0.29s; }
+    .d5 { transition-delay: 0.37s; }
+
+    /* Gold rule animation */
+    .gold-rule {
+      display: block;
+      height: 1px;
+      background: var(--gold);
+      width: 0;
+      transition: width 0.7s ease;
+    }
+    .gold-rule.visible { width: var(--rule-w, 64px); }
+
+    /* ─── CONTAINER ────────────────────────────────────── */
+    .container {
+      width: 100%;
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 0 40px;
+    }
+
+    /* ─── SECTION LABEL ────────────────────────────────── */
+    .section-label {
+      display: block;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.7rem;
+      color: var(--gold);
+      letter-spacing: 0.35em;
+      text-transform: uppercase;
+      margin-bottom: 16px;
+    }
+
+    /* ═══════════════════════════════════════════════════ */
+    /*  SECTION 1 — NAVBAR                                */
+    /* ═══════════════════════════════════════════════════ */
+    #navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      height: 66px;
+      z-index: 1000;
+      transition: background 0.3s ease, border-color 0.3s ease, backdrop-filter 0.3s ease;
+      border-bottom: 1px solid transparent;
+    }
+    #navbar.scrolled {
+      background: rgba(8,9,13,0.96);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border-bottom-color: rgba(184,149,63,0.15);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 100%;
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 0 40px;
+    }
+    .nav-logo {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 1.35rem;
+      color: var(--white);
+      white-space: nowrap;
+    }
+    .nav-logo span { color: var(--gold); }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 36px;
+      list-style: none;
+    }
+    .nav-links a {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 500;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(242,240,236,0.55);
+      position: relative;
+      transition: color 0.2s;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute;
+      bottom: -3px; left: 0;
+      height: 1px;
+      width: 0;
+      background: var(--gold);
+      transition: width 0.25s ease;
+    }
+    .nav-links a:hover { color: var(--gold); }
+    .nav-links a:hover::after { width: 100%; }
+    .nav-cta {
+      background: var(--gold);
+      color: var(--black);
+      padding: 9px 22px;
+      border-radius: 2px;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.8rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: background 0.2s ease, box-shadow 0.2s ease;
+      white-space: nowrap;
+    }
+    .nav-cta:hover {
+      background: var(--gold-lt);
+      box-shadow: 0 0 20px rgba(184,149,63,0.3);
+    }
+    /* Hamburger */
+    .hamburger {
+      display: none;
+      flex-direction: column;
+      gap: 5px;
+      cursor: pointer;
+      padding: 4px;
+      z-index: 1100;
+    }
+    .hamburger span {
+      display: block;
+      width: 24px;
+      height: 2px;
+      background: var(--white);
+      transition: transform 0.3s, opacity 0.3s;
+      transform-origin: center;
+    }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* Mobile overlay menu */
+    .mobile-menu {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(8,9,13,0.98);
+      z-index: 999;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+    }
+    .mobile-menu.open { display: flex; }
+    .mobile-menu a {
+      font-family: 'Playfair Display', serif;
+      font-size: 2rem;
+      color: var(--white);
+      transition: color 0.2s;
+    }
+    .mobile-menu a:hover { color: var(--gold); }
+    .mobile-menu .nav-cta {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.9rem;
+      margin-top: 8px;
+    }
+
+    /* ═══════════════════════════════════════════════════ */
+    /*  SECTION 2 — HERO                                  */
+    /* ═══════════════════════════════════════════════════ */
+    #hero {
+      min-height: 100vh;
+      background: var(--black);
+      position: relative;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+    }
+    /* Diagonal texture */
+    #hero::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background-image: repeating-linear-gradient(
+        45deg,
+        rgba(255,255,255,0.015) 1px,
+        transparent 1px,
+        transparent 32px,
+        rgba(255,255,255,0.015) 32px
+      );
+      background-size: 32px 32px;
+      pointer-events: none;
+    }
+    /* Gold radial glow */
+    .hero-glow {
+      position: absolute;
+      top: 30%; right: 15%;
+      width: 600px; height: 600px;
+      background: radial-gradient(circle, rgba(184,149,63,0.07), transparent 65%);
+      pointer-events: none;
+    }
+    /* N&A monogram */
+    .hero-monogram {
+      position: absolute;
+      right: -40px; top: 50%;
+      transform: translateY(-50%);
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 28vw;
+      line-height: 1;
+      color: rgba(184,149,63,0.03);
+      letter-spacing: -0.02em;
+      pointer-events: none;
+      user-select: none;
+      white-space: nowrap;
+    }
+    .hero-content {
+      position: relative;
+      z-index: 2;
+      max-width: 760px;
+      padding: 0 80px;
+      padding-top: 100px;
+    }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: rgba(37,99,235,0.08);
+      border: 1px solid rgba(37,99,235,0.2);
+      border-radius: 20px;
+      padding: 6px 16px;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #93C5FD;
+      margin-bottom: 32px;
+    }
+    /* Hero H1 clip-path reveal */
+    .hero-h1 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: clamp(3rem, 5.5vw, 6rem);
+      color: var(--white);
+      line-height: 1.0;
+      margin-bottom: 8px;
+      overflow: hidden;
+    }
+    .hero-h1 span.line {
+      display: block;
+      clip-path: inset(0 100% 0 0);
+      animation: clipReveal 0.9s cubic-bezier(0.22,1,0.36,1) forwards;
+    }
+    .hero-h1 span.line:nth-child(1) { animation-delay: 0.2s; }
+    .hero-h1 span.line:nth-child(2) { animation-delay: 0.38s; font-style: italic; }
+    @keyframes clipReveal {
+      to { clip-path: inset(0 0% 0 0); }
+    }
+    .hero-h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 400;
+      font-style: italic;
+      font-size: clamp(1.2rem, 2.2vw, 2rem);
+      color: var(--gold);
+      margin-bottom: 32px;
+      opacity: 0;
+      transform: translateY(16px);
+      animation: fadeUp 0.6s ease forwards;
+      animation-delay: 0.55s;
+    }
+    .hero-tagline {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 400;
+      font-size: 1.05rem;
+      color: rgba(242,240,236,0.6);
+      line-height: 1.9;
+      max-width: 520px;
+      margin-bottom: 48px;
+      opacity: 0;
+      transform: translateY(16px);
+      animation: fadeUp 0.6s ease forwards;
+      animation-delay: 0.7s;
+    }
+    @keyframes fadeUp {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .hero-cta-row {
+      display: flex;
+      gap: 16px;
+      flex-wrap: wrap;
+      opacity: 0;
+      transform: translateY(16px);
+      animation: fadeUp 0.6s ease forwards;
+      animation-delay: 0.85s;
+    }
+    .btn-primary {
+      background: var(--gold);
+      color: var(--black);
+      padding: 15px 34px;
+      border-radius: 2px;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.88rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      transition: background 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+      animation: goldPulse 3.5s ease-in-out infinite;
+      display: inline-block;
+    }
+    .btn-primary:hover {
+      background: var(--gold-lt);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 32px rgba(184,149,63,0.28);
+    }
+    @keyframes goldPulse {
+      0%, 100% { box-shadow: 0 0 0 rgba(184,149,63,0); }
+      50%       { box-shadow: 0 0 22px rgba(184,149,63,0.22); }
+    }
+    .btn-secondary {
+      background: transparent;
+      border: 1px solid rgba(242,240,236,0.2);
+      color: rgba(242,240,236,0.65);
+      padding: 15px 34px;
+      border-radius: 2px;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.88rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      transition: border-color 0.2s ease, color 0.2s ease;
+      display: inline-block;
+    }
+    .btn-secondary:hover {
+      border-color: var(--gold);
+      color: var(--gold);
+    }
+    .hero-trust {
+      display: flex;
+      gap: 24px;
+      flex-wrap: wrap;
+      margin-top: 36px;
+      opacity: 0;
+      animation: fadeUp 0.6s ease forwards;
+      animation-delay: 1s;
+    }
+    .trust-chip {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.78rem;
+      color: rgba(242,240,236,0.4);
+    }
+    .trust-chip .check {
+      color: var(--green);
+      font-size: 0.85rem;
+    }
+    /* Scroll indicator */
+    .scroll-indicator {
+      position: absolute;
+      bottom: 36px;
+      left: 50%;
+      transform: translateX(-50%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 8px;
+      z-index: 2;
+    }
+    .scroll-line {
+      width: 1px;
+      height: 40px;
+      background: rgba(184,149,63,0.4);
+      animation: scrollBounce 1.8s ease-in-out infinite;
+    }
+    .scroll-text {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.6rem;
+      letter-spacing: 0.25em;
+      text-transform: uppercase;
+      color: rgba(184,149,63,0.4);
+    }
+    @keyframes scrollBounce {
+      0%, 100% { transform: scaleY(1); opacity: 0.4; }
+      50%       { transform: scaleY(0.5); opacity: 0.8; }
+    }
+
+    /* ═══════════════════════════════════════════════════ */
+    /*  SECTION 3 — GLOBAL REACH BAR                     */
+    /* ═══════════════════════════════════════════════════ */
+    #global-reach {
+      background: var(--surface);
+      border-top: 1px solid rgba(184,149,63,0.1);
+      border-bottom: 1px solid rgba(184,149,63,0.1);
+      padding: 36px 0;
+    }
+    .reach-inner {
+      display: flex;
+      justify-content: center;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+    .country-chip {
+      padding: 14px 36px;
+      border-right: 1px solid rgba(255,255,255,0.06);
+      text-align: center;
+      flex: 1;
+    }
+    .country-chip:last-child { border-right: none; }
+    .country-flag {
+      font-size: 1.4rem;
+      display: block;
+      line-height: 1;
+    }
+    .country-name {
+      display: block;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.78rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: rgba(242,240,236,0.45);
+      margin-top: 6px;
+    }
+
+    /* ═══════════════════════════════════════════════════ */
+    /*  SECTION 4 — STATS                                 */
+    /* ═══════════════════════════════════════════════════ */
+    #stats {
+      background: var(--surface);
+      padding: 64px 0;
+    }
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 0 40px;
+    }
+    .stat-item {
+      text-align: center;
+      padding: 16px 24px;
+      border-right: 1px solid rgba(255,255,255,0.06);
+    }
+    .stat-item:last-child { border-right: none; }
+    .stat-number {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 4rem;
+      color: var(--gold);
+      line-height: 1;
+      display: block;
+    }
+    .stat-label {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 500;
+      font-size: 0.7rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(242,240,236,0.35);
+      margin-top: 10px;
+      display: block;
+    }
+
+    /* ═══════════════════════════════════════════════════ */
+    /*  SECTION 5 — SERVICES                              */
+    /* ═══════════════════════════════════════════════════ */
+    #services {
+      background: var(--black);
+      padding: 120px 0;
+    }
+    .services-header { margin-bottom: 0; }
+    .services-h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: clamp(2.2rem, 3.8vw, 3.6rem);
+      color: var(--white);
+      line-height: 1.1;
+      margin-bottom: 0;
+      margin-top: 12px;
+    }
+    .services-subtitle {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 400;
+      font-size: 0.96rem;
+      color: rgba(242,240,236,0.45);
+      max-width: 520px;
+      line-height: 1.85;
+      margin-top: 16px;
+    }
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 2px;
+      margin-top: 56px;
+    }
+    /* Last 2 cards centered */
+    .services-grid .service-card:nth-child(4) { grid-column: 1 / 2; margin-left: auto; }
+    .services-grid .service-card:nth-child(5) { grid-column: 2 / 3; }
+
+    .service-card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-left: 3px solid transparent;
+      padding: 44px 36px 40px;
+      position: relative;
+      overflow: hidden;
+      transition: all 0.3s ease;
+      cursor: default;
+    }
+    .service-card::after {
+      content: '';
+      position: absolute;
+      top: 18px; right: 18px;
+      width: 14px; height: 14px;
+      border-top: 1px solid rgba(184,149,63,0.15);
+      border-right: 1px solid rgba(184,149,63,0.15);
+      transition: border-color 0.3s;
+    }
+    .service-card:hover {
+      border-left-color: var(--gold);
+      background: #1A1B24;
+      transform: translateY(-5px);
+      box-shadow: 0 20px 48px rgba(0,0,0,0.3);
+    }
+    .service-card:hover::after {
+      border-color: var(--gold);
+    }
+    .service-card:hover .service-icon { color: var(--gold); }
+    .service-number {
+      position: absolute;
+      bottom: 20px; right: 28px;
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 5rem;
+      color: rgba(184,149,63,0.04);
+      line-height: 1;
+      pointer-events: none;
+      user-select: none;
+    }
+    .service-icon {
+      font-size: 2rem;
+      margin-bottom: 22px;
+      color: rgba(184,149,63,0.6);
+      transition: color 0.3s;
+      display: block;
+    }
+    .service-title {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      font-size: 1.25rem;
+      color: var(--white);
+      margin-bottom: 14px;
+    }
+    .service-desc {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 400;
+      font-size: 0.87rem;
+      color: rgba(242,240,236,0.45);
+      line-height: 1.85;
+    }
+
+    /* ═══════════════════════════════════════════════════ */
+    /*  SECTION 6 — WHY CHOOSE US                        */
+    /* ═══════════════════════════════════════════════════ */
+    #why-us {
+      background: var(--surface);
+      padding: 120px 0;
+    }
+    .why-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 88px;
+      align-items: start;
+    }
+    .why-h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: clamp(2rem, 3.5vw, 3.4rem);
+      color: var(--white);
+      line-height: 1.15;
+      margin-top: 12px;
+    }
+    .why-h2 em {
+      font-style: italic;
+      color: var(--gold);
+    }
+    .why-para {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.96rem;
+      color: rgba(242,240,236,0.5);
+      line-height: 1.85;
+      margin-top: 20px;
+    }
+    .btn-outline-gold {
+      display: inline-block;
+      border: 1px solid var(--gold);
+      color: var(--gold);
+      padding: 13px 28px;
+      border-radius: 2px;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.88rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      margin-top: 36px;
+      transition: background 0.2s ease, color 0.2s ease;
+    }
+    .btn-outline-gold:hover {
+      background: var(--gold);
+      color: var(--black);
+    }
+    .promise-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+    .promise-card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-left: 3px solid var(--gold);
+      padding: 24px 22px;
+      border-radius: 2px;
+    }
+    .promise-icon {
+      font-size: 1.4rem;
+      margin-bottom: 10px;
+      display: block;
+    }
+    .promise-title {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.88rem;
+      color: var(--white);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      margin-bottom: 6px;
+    }
+    .promise-text {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 400;
+      font-size: 0.8rem;
+      color: rgba(242,240,236,0.45);
+      line-height: 1.7;
+    }
+
+    /* ═══════════════════════════════════════════════════ */
+    /*  SECTION 7 — WHO WE SERVE                         */
+    /* ═══════════════════════════════════════════════════ */
+    #who-we-serve {
+      background: var(--black);
+      padding: 100px 0;
+    }
+    .serve-h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: clamp(2rem, 3.5vw, 3.2rem);
+      color: var(--white);
+      margin-top: 12px;
+      line-height: 1.15;
+    }
+    .serve-subtitle {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.96rem;
+      color: rgba(242,240,236,0.45);
+      max-width: 540px;
+      line-height: 1.85;
+      margin-top: 14px;
+      margin-bottom: 56px;
+    }
+    .serve-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 16px;
+    }
+    .serve-card {
+      background: var(--card);
+      border: 1px solid rgba(255,255,255,0.06);
+      border-top: 2px solid var(--gold);
+      padding: 36px 28px;
+      text-align: center;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .serve-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 16px 40px rgba(0,0,0,0.25);
+    }
+    .serve-icon {
+      font-size: 2.2rem;
+      margin-bottom: 16px;
+      display: block;
+    }
+    .serve-title {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: var(--white);
+      margin-bottom: 12px;
+    }
+    .serve-desc {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.82rem;
+      color: rgba(242,240,236,0.45);
+      line-height: 1.75;
+    }
+
+    /* ═══════════════════════════════════════════════════ */
+    /*  SECTION 8 — CONTACT                               */
+    /* ═══════════════════════════════════════════════════ */
+    #contact {
+      background: var(--surface);
+      padding: 120px 0;
+    }
+    .contact-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: start;
+    }
+    .contact-h2 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: clamp(2rem, 3vw, 3rem);
+      color: var(--white);
+      line-height: 1.2;
+      margin-top: 12px;
+    }
+    .contact-h2 em {
+      font-style: italic;
+      color: var(--gold);
+    }
+    .contact-body {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.96rem;
+      color: rgba(242,240,236,0.5);
+      line-height: 1.85;
+      margin-top: 16px;
+      margin-bottom: 32px;
+    }
+    .contact-details { display: flex; flex-direction: column; gap: 18px; margin-bottom: 32px; }
+    .contact-row { display: flex; align-items: center; gap: 16px; }
+    .contact-icon-circle {
+      width: 40px; height: 40px;
+      border: 1px solid rgba(184,149,63,0.4);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+      color: var(--gold);
+    }
+    .contact-row-info { display: flex; flex-direction: column; }
+    .contact-row-label {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.72rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: rgba(242,240,236,0.3);
+      margin-bottom: 2px;
+    }
+    .contact-row-value {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.9rem;
+      color: rgba(242,240,236,0.75);
+    }
+    .contact-row-value a {
+      color: rgba(242,240,236,0.75);
+      transition: color 0.2s;
+    }
+    .contact-row-value a:hover { color: var(--gold); }
+    .btn-whatsapp {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--green);
+      color: #fff;
+      padding: 15px 32px;
+      border-radius: 2px;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.88rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      transition: background 0.2s ease, box-shadow 0.2s ease;
+    }
+    .btn-whatsapp:hover {
+      background: #15803D;
+      box-shadow: 0 0 20px rgba(22,163,74,0.3);
+    }
+    .social-row {
+      display: flex;
+      gap: 12px;
+      margin-top: 24px;
+    }
+    .social-icon {
+      width: 40px; height: 40px;
+      border: 1px solid rgba(184,149,63,0.4);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--gold);
+      font-size: 1rem;
+      transition: background 0.2s ease, border-color 0.2s ease;
+      text-decoration: none;
+    }
+    .social-icon:hover {
+      background: var(--gold-glow);
+      border-color: var(--gold);
+    }
+    /* Inquiry Form */
+    .inquiry-form {
+      background: var(--card);
+      border: 1px solid rgba(184,149,63,0.12);
+      border-top: 2px solid var(--gold);
+      padding: 48px 40px;
+      border-radius: 4px;
+    }
+    .form-heading {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      font-size: 1.75rem;
+      color: var(--white);
+      margin-bottom: 6px;
+    }
+    .form-sub {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.85rem;
+      color: rgba(242,240,236,0.4);
+      margin-bottom: 28px;
+    }
+    .form-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 14px;
+      margin-bottom: 14px;
+    }
+    .form-group { display: flex; flex-direction: column; gap: 6px; }
+    .form-group label {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.75rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(242,240,236,0.4);
+    }
+    .form-group input,
+    .form-group select,
+    .form-group textarea {
+      background: rgba(8,9,13,0.8);
+      border: 1px solid rgba(255,255,255,0.1);
+      border-radius: 2px;
+      color: var(--white);
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.9rem;
+      padding: 12px 14px;
+      transition: border-color 0.2s ease, box-shadow 0.2s ease;
+      outline: none;
+      width: 100%;
+      appearance: none;
+      -webkit-appearance: none;
+    }
+    .form-group select {
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6' viewBox='0 0 10 6'%3E%3Cpath d='M1 1l4 4 4-4' stroke='%23B8953F' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+      background-repeat: no-repeat;
+      background-position: right 14px center;
+      padding-right: 36px;
+      cursor: pointer;
+    }
+    .form-group select option { background: #15161E; color: var(--white); }
+    .form-group input:focus,
+    .form-group select:focus,
+    .form-group textarea:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 2px rgba(184,149,63,0.12);
+    }
+    .form-group input::placeholder,
+    .form-group textarea::placeholder {
+      color: rgba(242,240,236,0.25);
+    }
+    .form-group textarea { resize: vertical; min-height: 90px; }
+    .form-full { margin-bottom: 14px; }
+    .btn-submit {
+      width: 100%;
+      background: var(--gold);
+      color: var(--black);
+      padding: 16px;
+      border-radius: 2px;
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 700;
+      font-size: 0.9rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      transition: background 0.2s ease, box-shadow 0.2s ease;
+      margin-top: 8px;
+      cursor: pointer;
+      border: none;
+    }
+    .btn-submit:hover {
+      background: var(--gold-lt);
+      box-shadow: 0 4px 20px rgba(184,149,63,0.25);
+    }
+
+    /* ═══════════════════════════════════════════════════ */
+    /*  SECTION 9 — FOOTER                                */
+    /* ═══════════════════════════════════════════════════ */
+    #footer {
+      background: var(--black);
+      border-top: 1px solid rgba(184,149,63,0.1);
+      padding: 64px 0 0;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.4fr 1fr 1fr;
+      gap: 60px;
+      padding-bottom: 48px;
+    }
+    .footer-logo {
+      font-family: 'Playfair Display', serif;
+      font-weight: 700;
+      font-size: 1.5rem;
+      color: var(--white);
+    }
+    .footer-logo span { color: var(--gold); }
+    .footer-tagline {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.85rem;
+      color: rgba(242,240,236,0.4);
+      margin-top: 8px;
+    }
+    .footer-global {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.72rem;
+      color: rgba(242,240,236,0.3);
+      letter-spacing: 0.1em;
+      margin-top: 14px;
+    }
+    .footer-social { display: flex; gap: 10px; margin-top: 20px; }
+    .footer-col-label {
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 600;
+      font-size: 0.72rem;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(242,240,236,0.3);
+      margin-bottom: 20px;
+    }
+    .footer-links { list-style: none; display: flex; flex-direction: column; gap: 12px; }
+    .footer-links a {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.88rem;
+      color: rgba(242,240,236,0.5);
+      transition: color 0.2s;
+    }
+    .footer-links a:hover { color: var(--gold); }
+    .footer-contact-item {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.88rem;
+      color: rgba(242,240,236,0.5);
+      line-height: 1.6;
+      margin-bottom: 10px;
+    }
+    .footer-contact-item a {
+      color: rgba(242,240,236,0.5);
+      transition: color 0.2s;
+    }
+    .footer-contact-item a:hover { color: var(--gold); }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.05);
+      padding: 22px 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .footer-copy,
+    .footer-right {
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.75rem;
+      color: rgba(242,240,236,0.25);
+    }
+    /* Demo disclaimer */
+    .demo-banner {
+      background: rgba(184,149,63,0.08);
+      border: 1px solid rgba(184,149,63,0.2);
+      text-align: center;
+      padding: 10px 20px;
+      font-family: 'DM Sans', sans-serif;
+      font-size: 0.78rem;
+      color: rgba(242,240,236,0.5);
+    }
+    .demo-banner strong { color: var(--gold-lt); }
+
+    /* ═══════════════════════════════════════════════════ */
+    /*  RESPONSIVE                                        */
+    /* ═══════════════════════════════════════════════════ */
+    @media (max-width: 1024px) {
+      .why-inner { grid-template-columns: 1fr; gap: 56px; }
+      .serve-grid { grid-template-columns: repeat(2, 1fr); }
+      .contact-inner { grid-template-columns: 1fr; gap: 56px; }
+      .services-grid { grid-template-columns: repeat(2, 1fr); }
+      .services-grid .service-card:nth-child(4) { grid-column: auto; margin-left: 0; }
+      .services-grid .service-card:nth-child(5) { grid-column: auto; }
+      .footer-grid { grid-template-columns: 1fr 1fr; }
+    }
+    @media (max-width: 768px) {
+      .nav-links, .nav-cta { display: none; }
+      .hamburger { display: flex; }
+      .hero-content { padding: 0 24px; padding-top: 100px; }
+      .hero-monogram { font-size: 50vw; opacity: 1; }
+      .container { padding: 0 24px; }
+      .stats-grid { grid-template-columns: repeat(2, 1fr); }
+      .stat-item:nth-child(2) { border-right: none; }
+      .stat-item:nth-child(1),
+      .stat-item:nth-child(2) { border-bottom: 1px solid rgba(255,255,255,0.06); }
+      .reach-inner { flex-wrap: wrap; }
+      .country-chip { width: 33.33%; border-right: 1px solid rgba(255,255,255,0.06) !important; border-bottom: 1px solid rgba(255,255,255,0.06); }
+      .services-grid { grid-template-columns: 1fr; }
+      .serve-grid { grid-template-columns: 1fr 1fr; }
+      .form-row { grid-template-columns: 1fr; }
+      .footer-grid { grid-template-columns: 1fr; gap: 36px; }
+      .footer-bottom { flex-direction: column; gap: 8px; text-align: center; }
+      .inquiry-form { padding: 32px 24px; }
+      #services { padding: 80px 0; }
+      #why-us { padding: 80px 0; }
+      #who-we-serve { padding: 70px 0; }
+      #contact { padding: 80px 0; }
+      #footer { padding: 48px 0 0; }
+    }
+    @media (max-width: 480px) {
+      .serve-grid { grid-template-columns: 1fr; }
+      .promise-grid { grid-template-columns: 1fr; }
+      .hero-cta-row { flex-direction: column; }
+      .btn-primary, .btn-secondary { text-align: center; }
+      .hero-trust { gap: 12px; }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- DEMO DISCLAIMER BANNER -->
+  <div class="demo-banner">
+    <strong>Demo Website</strong> — This is a demonstration site for Naman &amp; Associates. It is not the official firm website and is not intended to impersonate the business.
+  </div>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  NAVBAR                                           -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <nav id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">Naman <span>&amp;</span> Associates</a>
+      <ul class="nav-links" role="list">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why-us">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a href="#contact" class="nav-cta">Book Consultation</a>
+      <button class="hamburger" id="hamburger" aria-label="Toggle menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Mobile navigation">
+    <a href="#hero"     onclick="closeMobile()">Home</a>
+    <a href="#services" onclick="closeMobile()">Services</a>
+    <a href="#why-us"   onclick="closeMobile()">About</a>
+    <a href="#contact"  onclick="closeMobile()">Contact</a>
+    <a href="#contact"  onclick="closeMobile()" class="nav-cta">Book Consultation</a>
+  </div>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  HERO                                             -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <section id="hero" aria-label="Hero">
+    <div class="hero-glow" aria-hidden="true"></div>
+    <div class="hero-monogram" aria-hidden="true">N&amp;A</div>
+    <div class="hero-content">
+      <div class="hero-badge" aria-label="Global reach">
+        🌐 Serving USA &middot; UK &middot; Australia &middot; Canada &middot; India
+      </div>
+      <h1 class="hero-h1" aria-label="Naman and Associates">
+        <span class="line">Naman &amp;</span>
+        <span class="line">Associates</span>
+      </h1>
+      <h2 class="hero-h2">Chartered Accountants</h2>
+      <span class="gold-rule" style="--rule-w:64px; margin: 0 0 32px;"></span>
+      <p class="hero-tagline">
+        From bookkeeping to boardroom advisory — we bring precision, integrity, and deep expertise to every engagement. Trusted by individuals and enterprises across India and the globe.
+      </p>
+      <div class="hero-cta-row">
+        <a href="#contact" class="btn-primary">Book a Consultation</a>
+        <a href="#services" class="btn-secondary">Our Services</a>
+      </div>
+      <div class="hero-trust" aria-label="Trust indicators">
+        <div class="trust-chip"><span class="check">✓</span> ICAI Registered</div>
+        <div class="trust-chip"><span class="check">✓</span> Global Clientele</div>
+        <div class="trust-chip"><span class="check">✓</span> 100% Compliance Focused</div>
+        <div class="trust-chip"><span class="check">✓</span> Technology Driven</div>
+      </div>
+    </div>
+    <div class="scroll-indicator" aria-hidden="true">
+      <div class="scroll-line"></div>
+      <span class="scroll-text">Scroll</span>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  GLOBAL REACH BAR                                 -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <section id="global-reach" aria-label="Countries we serve">
+    <div class="reach-inner fi">
+      <div class="country-chip">
+        <span class="country-flag" role="img" aria-label="India">🇮🇳</span>
+        <span class="country-name">India</span>
+      </div>
+      <div class="country-chip">
+        <span class="country-flag" role="img" aria-label="USA">🇺🇸</span>
+        <span class="country-name">USA</span>
+      </div>
+      <div class="country-chip">
+        <span class="country-flag" role="img" aria-label="United Kingdom">🇬🇧</span>
+        <span class="country-name">UK</span>
+      </div>
+      <div class="country-chip">
+        <span class="country-flag" role="img" aria-label="Australia">🇦🇺</span>
+        <span class="country-name">Australia</span>
+      </div>
+      <div class="country-chip">
+        <span class="country-flag" role="img" aria-label="Canada">🇨🇦</span>
+        <span class="country-name">Canada</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  STATS                                            -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <section id="stats" aria-label="Firm statistics">
+    <div class="stats-grid">
+      <div class="stat-item fi d1">
+        <span class="stat-number" data-target="5" data-suffix="+">0+</span>
+        <span class="stat-label">Years in Practice</span>
+      </div>
+      <div class="stat-item fi d2">
+        <span class="stat-number" data-target="200" data-suffix="+">0+</span>
+        <span class="stat-label">Clients Served</span>
+      </div>
+      <div class="stat-item fi d3">
+        <span class="stat-number" data-target="5" data-suffix="">0</span>
+        <span class="stat-label">Countries Served</span>
+      </div>
+      <div class="stat-item fi d4">
+        <span class="stat-number" data-target="100" data-suffix="%">0%</span>
+        <span class="stat-label">On-Time Delivery</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  SERVICES                                         -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <section id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="services-header fi">
+        <span class="section-label">What We Offer</span>
+        <h2 class="services-h2" id="services-heading">Five Pillars of<br>Financial Excellence</h2>
+        <span class="gold-rule" style="--rule-w:56px; margin: 20px 0 16px; display:block;"></span>
+        <p class="services-subtitle">
+          Comprehensive financial services for individuals, businesses, and global professionals — delivered with precision and deep domain expertise.
+        </p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card fi d1">
+          <span class="service-icon" aria-hidden="true">📒</span>
+          <h3 class="service-title">Accounting &amp; Bookkeeping</h3>
+          <p class="service-desc">Accurate, technology-driven bookkeeping for businesses of all sizes. We maintain clean financial records so you always know exactly where you stand — whether you're in Lucknow or London.</p>
+          <span class="service-number" aria-hidden="true">01</span>
+        </div>
+        <div class="service-card fi d2">
+          <span class="service-icon" aria-hidden="true">🔍</span>
+          <h3 class="service-title">Audit &amp; Assurance</h3>
+          <p class="service-desc">Thorough statutory, internal, and tax audits conducted with zero compromise on accuracy. Our audit process gives stakeholders complete confidence in your financial statements.</p>
+          <span class="service-number" aria-hidden="true">02</span>
+        </div>
+        <div class="service-card fi d3">
+          <span class="service-icon" aria-hidden="true">⚖️</span>
+          <h3 class="service-title">Corporate &amp; Other Laws</h3>
+          <p class="service-desc">End-to-end compliance with Companies Act, FEMA, RBI regulations, and international corporate laws. We navigate the complexity so your business stays protected and compliant.</p>
+          <span class="service-number" aria-hidden="true">03</span>
+        </div>
+        <div class="service-card fi d4">
+          <span class="service-icon" aria-hidden="true">📊</span>
+          <h3 class="service-title">Taxation</h3>
+          <p class="service-desc">Strategic tax planning and preparation for individuals, HUFs, and corporates — including Indian income tax, GST, and international tax for NRIs, CPAs, and global businesses.</p>
+          <span class="service-number" aria-hidden="true">04</span>
+        </div>
+        <div class="service-card fi d5">
+          <span class="service-icon" aria-hidden="true">🧠</span>
+          <h3 class="service-title">Management Consultancy</h3>
+          <p class="service-desc">CFO-level advisory, financial planning, business restructuring, and growth strategy — delivered by experienced professionals who understand both numbers and business dynamics.</p>
+          <span class="service-number" aria-hidden="true">05</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  WHY CHOOSE US                                    -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <section id="why-us" class="tex" aria-labelledby="why-heading">
+    <div class="container">
+      <div class="why-inner">
+        <div class="why-left fi">
+          <span class="section-label">Why Naman &amp; Associates</span>
+          <h2 class="why-h2" id="why-heading">Built on Trust.<br>Driven by <em>Precision.</em></h2>
+          <span class="gold-rule" style="--rule-w:52px; display:block; margin-top:24px;"></span>
+          <p class="why-para">
+            At Naman &amp; Associates, we believe that great financial counsel goes beyond compliance. It's about understanding your goals, anticipating risks, and delivering solutions that actually move your business forward.
+          </p>
+          <p class="why-para">
+            Our team brings deep expertise across Indian and international financial frameworks — making us uniquely positioned to serve clients in India as well as CPAs, EAs, and businesses across the USA, UK, Australia, and Canada.
+          </p>
+          <a href="#contact" class="btn-outline-gold">Work With Us &rarr;</a>
+        </div>
+        <div class="why-right">
+          <div class="promise-grid">
+            <div class="promise-card fi d1">
+              <span class="promise-icon" aria-hidden="true">👤</span>
+              <div class="promise-title">Client-Focused</div>
+              <p class="promise-text">Your goals drive every recommendation we make.</p>
+            </div>
+            <div class="promise-card fi d2">
+              <span class="promise-icon" aria-hidden="true">🏆</span>
+              <div class="promise-title">Quality &amp; Excellence</div>
+              <p class="promise-text">Committed to value addition in every engagement.</p>
+            </div>
+            <div class="promise-card fi d3">
+              <span class="promise-icon" aria-hidden="true">🌐</span>
+              <div class="promise-title">Global Expertise</div>
+              <p class="promise-text">Deep knowledge of Indian and international financial law.</p>
+            </div>
+            <div class="promise-card fi d4">
+              <span class="promise-icon" aria-hidden="true">💻</span>
+              <div class="promise-title">Technology Driven</div>
+              <p class="promise-text">Modern tools for faster, more accurate delivery.</p>
+            </div>
+            <div class="promise-card fi d5">
+              <span class="promise-icon" aria-hidden="true">🔒</span>
+              <div class="promise-title">Confidentiality</div>
+              <p class="promise-text">Your financial data stays completely protected.</p>
+            </div>
+            <div class="promise-card fi d5">
+              <span class="promise-icon" aria-hidden="true">⏱️</span>
+              <div class="promise-title">Timely Execution</div>
+              <p class="promise-text">Deadlines are non-negotiable. Always on time.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  WHO WE SERVE                                     -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <section id="who-we-serve" aria-labelledby="serve-heading">
+    <div class="container">
+      <div class="fi">
+        <span class="section-label">Our Clients</span>
+        <h2 class="serve-h2" id="serve-heading">Who We Work With</h2>
+        <p class="serve-subtitle">
+          From salaried individuals to multinational enterprises — our services are tailored to your specific context and goals.
+        </p>
+      </div>
+      <div class="serve-grid">
+        <div class="serve-card fi d1">
+          <span class="serve-icon" aria-hidden="true">👤</span>
+          <h3 class="serve-title">Individuals &amp; HUFs</h3>
+          <p class="serve-desc">ITR filing, tax planning, and personal finance advisory for salaried and self-employed individuals.</p>
+        </div>
+        <div class="serve-card fi d2">
+          <span class="serve-icon" aria-hidden="true">🏢</span>
+          <h3 class="serve-title">Businesses &amp; Startups</h3>
+          <p class="serve-desc">Bookkeeping, GST, audit, and compliance — everything your growing business needs in one place.</p>
+        </div>
+        <div class="serve-card fi d3">
+          <span class="serve-icon" aria-hidden="true">🌍</span>
+          <h3 class="serve-title">Global Professionals</h3>
+          <p class="serve-desc">Specialised services for NRIs, CPAs, EAs, and international clients requiring India-linked financial expertise.</p>
+        </div>
+        <div class="serve-card fi d4">
+          <span class="serve-icon" aria-hidden="true">🏦</span>
+          <h3 class="serve-title">Enterprises &amp; Corporates</h3>
+          <p class="serve-desc">CFO services, management consultancy, audit, and strategic financial planning for larger organisations.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  CONTACT                                          -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <section id="contact" class="tex" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="contact-inner">
+        <!-- LEFT: Info -->
+        <div class="contact-left fi">
+          <span class="section-label">Get In Touch</span>
+          <h2 class="contact-h2" id="contact-heading">Let's Work On Your<br>Finances <em>Together</em></h2>
+          <p class="contact-body">
+            Whether you're filing your first ITR, restructuring your business, or need an outsourced accounting partner from across the globe — we're ready to help.
+          </p>
+          <div class="contact-details" role="list">
+            <div class="contact-row" role="listitem">
+              <div class="contact-icon-circle" aria-hidden="true">📍</div>
+              <div class="contact-row-info">
+                <span class="contact-row-label">Location</span>
+                <span class="contact-row-value">Lucknow, Uttar Pradesh</span>
+              </div>
+            </div>
+            <div class="contact-row" role="listitem">
+              <div class="contact-icon-circle" aria-hidden="true">📞</div>
+              <div class="contact-row-info">
+                <span class="contact-row-label">Phone</span>
+                <span class="contact-row-value"><a href="tel:+918788020674">+91-8788020674</a></span>
+              </div>
+            </div>
+            <div class="contact-row" role="listitem">
+              <div class="contact-icon-circle" aria-hidden="true">✉️</div>
+              <div class="contact-row-info">
+                <span class="contact-row-label">Email</span>
+                <span class="contact-row-value"><a href="mailto:namanassociates01@gmail.com">namanassociates01@gmail.com</a></span>
+              </div>
+            </div>
+            <div class="contact-row" role="listitem">
+              <div class="contact-icon-circle" aria-hidden="true">💼</div>
+              <div class="contact-row-info">
+                <span class="contact-row-label">LinkedIn</span>
+                <span class="contact-row-value"><a href="https://linkedin.com/company/naman-associates-ca-firm" target="_blank" rel="noopener noreferrer">naman-associates-ca-firm</a></span>
+              </div>
+            </div>
+            <div class="contact-row" role="listitem">
+              <div class="contact-icon-circle" aria-hidden="true">🕐</div>
+              <div class="contact-row-info">
+                <span class="contact-row-label">Response</span>
+                <span class="contact-row-value">Within 24 hours</span>
+              </div>
+            </div>
+          </div>
+          <a href="https://wa.me/918788020674" target="_blank" rel="noopener noreferrer" class="btn-whatsapp">
+            💬 Chat on WhatsApp
+          </a>
+          <div class="social-row" role="list" aria-label="Social media links">
+            <a href="https://linkedin.com/company/naman-associates-ca-firm" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn" role="listitem">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="https://facebook.com/profile.php?id=100088112049901" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook" role="listitem">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="https://wa.me/918788020674" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="WhatsApp" role="listitem">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+            </a>
+            <a href="mailto:namanassociates01@gmail.com" class="social-icon" aria-label="Email" role="listitem">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- RIGHT: Form -->
+        <div class="inquiry-form fi d2" role="form" aria-labelledby="form-heading">
+          <h3 class="form-heading" id="form-heading">Send an Inquiry</h3>
+          <p class="form-sub">We'll get back to you within 24 hours.</p>
+          <form id="inquiry-form" novalidate>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-name">Full Name</label>
+                <input type="text" id="f-name" name="name" placeholder="Your full name" required autocomplete="name" />
+              </div>
+              <div class="form-group">
+                <label for="f-phone">Phone Number</label>
+                <input type="tel" id="f-phone" name="phone" placeholder="+91 XXXXX XXXXX" autocomplete="tel" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="f-service">Service Required</label>
+                <select id="f-service" name="service" required>
+                  <option value="" disabled selected>Select a service</option>
+                  <option>Accounting &amp; Bookkeeping</option>
+                  <option>Audit &amp; Assurance</option>
+                  <option>Corporate &amp; Other Laws</option>
+                  <option>Taxation</option>
+                  <option>Management Consultancy</option>
+                  <option>Multiple Services</option>
+                  <option>Not Sure — Need Guidance</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="f-client">Client Type</label>
+                <select id="f-client" name="clientType" required>
+                  <option value="" disabled selected>Select client type</option>
+                  <option>Individual / HUF</option>
+                  <option>Business / Startup</option>
+                  <option>NRI / Global Professional</option>
+                  <option>Corporate / Enterprise</option>
+                  <option>CPA / EA / CA (Outsourcing)</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group form-full">
+              <label for="f-message">Message</label>
+              <textarea id="f-message" name="message" rows="3" placeholder="Tell us briefly about your requirements..."></textarea>
+            </div>
+            <button type="submit" class="btn-submit">Send Inquiry via WhatsApp</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  FOOTER                                           -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <footer id="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer-grid">
+        <!-- Left -->
+        <div>
+          <div class="footer-logo">Naman <span>&amp;</span> Associates</div>
+          <div class="footer-tagline">Precision. Integrity. Excellence.</div>
+          <div class="footer-global">🌐 India &middot; USA &middot; UK &middot; Australia &middot; Canada</div>
+          <div class="footer-social" role="list" aria-label="Social media">
+            <a href="https://linkedin.com/company/naman-associates-ca-firm" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="LinkedIn" role="listitem">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="https://facebook.com/profile.php?id=100088112049901" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="Facebook" role="listitem">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="https://wa.me/918788020674" target="_blank" rel="noopener noreferrer" class="social-icon" aria-label="WhatsApp" role="listitem">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z"/></svg>
+            </a>
+            <a href="mailto:namanassociates01@gmail.com" class="social-icon" aria-label="Email" role="listitem">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </a>
+          </div>
+        </div>
+        <!-- Center -->
+        <div>
+          <div class="footer-col-label">Services</div>
+          <ul class="footer-links" role="list">
+            <li><a href="#services">Accounting &amp; Bookkeeping</a></li>
+            <li><a href="#services">Audit &amp; Assurance</a></li>
+            <li><a href="#services">Corporate &amp; Other Laws</a></li>
+            <li><a href="#services">Taxation</a></li>
+            <li><a href="#services">Management Consultancy</a></li>
+          </ul>
+        </div>
+        <!-- Right -->
+        <div>
+          <div class="footer-col-label">Contact</div>
+          <div class="footer-contact-item"><a href="tel:+918788020674">+91-8788020674</a></div>
+          <div class="footer-contact-item"><a href="mailto:namanassociates01@gmail.com">namanassociates01@gmail.com</a></div>
+          <div class="footer-contact-item">Lucknow, Uttar Pradesh, India</div>
+          <div class="footer-contact-item" style="color:rgba(242,240,236,0.35); font-size:0.8rem; margin-top:4px;">Mon–Sat: 9am–7pm IST</div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span class="footer-copy">&copy; 2025 Naman &amp; Associates. All Rights Reserved.</span>
+        <span class="footer-right">ICAI Registered | Global CA Firm</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ══════════════════════════════════════════════════ -->
+  <!--  JAVASCRIPT                                       -->
+  <!-- ══════════════════════════════════════════════════ -->
+  <script>
+    // ── Navbar scroll behaviour ──────────────────────
+    const navbar = document.getElementById('navbar');
+    window.addEventListener('scroll', () => {
+      navbar.classList.toggle('scrolled', window.scrollY > 40);
+    }, { passive: true });
+
+    // ── Mobile menu ──────────────────────────────────
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+    hamburger.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('open');
+      hamburger.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', String(isOpen));
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+    });
+    function closeMobile() {
+      mobileMenu.classList.remove('open');
+      hamburger.classList.remove('open');
+      hamburger.setAttribute('aria-expanded', 'false');
+      document.body.style.overflow = '';
+    }
+
+    // ── Intersection Observer: fade-in ──────────────
+    const fiObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+        }
+      });
+    }, { threshold: 0.12 });
+
+    document.querySelectorAll('.fi').forEach(el => fiObserver.observe(el));
+
+    // ── Gold rule reveal ─────────────────────────────
+    const ruleObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          ruleObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.5 });
+
+    document.querySelectorAll('.gold-rule').forEach(el => {
+      // Hero rules animate with the page load
+      if (el.closest('#hero')) {
+        setTimeout(() => el.classList.add('visible'), 700);
+      } else {
+        ruleObserver.observe(el);
+      }
+    });
+
+    // ── Count-up stats ───────────────────────────────
+    let statsAnimated = false;
+    const statsSection = document.getElementById('stats');
+    const statNumbers = document.querySelectorAll('.stat-number[data-target]');
+
+    function animateCount(el) {
+      const target = parseInt(el.dataset.target, 10);
+      const suffix = el.dataset.suffix || '';
+      const duration = 1800;
+      const start = performance.now();
+      function update(now) {
+        const elapsed = now - start;
+        const progress = Math.min(elapsed / duration, 1);
+        // ease-out cubic
+        const ease = 1 - Math.pow(1 - progress, 3);
+        const current = Math.floor(ease * target);
+        el.textContent = current + suffix;
+        if (progress < 1) requestAnimationFrame(update);
+        else el.textContent = target + suffix;
+      }
+      requestAnimationFrame(update);
+    }
+
+    const statsObserver = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting && !statsAnimated) {
+          statsAnimated = true;
+          statNumbers.forEach(el => animateCount(el));
+          statsObserver.disconnect();
+        }
+      });
+    }, { threshold: 0.3 });
+    statsObserver.observe(statsSection);
+
+    // ── WhatsApp form submission ──────────────────────
+    document.getElementById('inquiry-form').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const name    = (document.getElementById('f-name').value    || '').trim() || 'A visitor';
+      const phone   = (document.getElementById('f-phone').value   || '').trim();
+      const service = (document.getElementById('f-service').value || 'your service').trim();
+      const client  = (document.getElementById('f-client').value  || 'a client').trim();
+      const message = (document.getElementById('f-message').value || '').trim();
+
+      let text = `Hi! I'm ${name}. I'm a ${client} looking for help with ${service}.`;
+      if (message) text += ` ${message}`;
+      if (phone)   text += ` My contact number is ${phone}.`;
+      text += ' Please get in touch.';
+
+      const url = 'https://wa.me/918788020674?text=' + encodeURIComponent(text);
+      window.open(url, '_blank', 'noopener,noreferrer');
+    });
+
+    // ── Smooth scroll for anchor links ───────────────
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          e.preventDefault();
+          const offset = 66;
+          const top = target.getBoundingClientRect().top + window.scrollY - offset;
+          window.scrollTo({ top, behavior: 'smooth' });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
